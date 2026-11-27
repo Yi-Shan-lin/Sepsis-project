@@ -1,0 +1,17 @@
+# Python 3.11 (results obtained with Python 3.11.5)
+
+# Preprocessing, training and evaluation
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.2
+joblib==1.4.2
+threadpoolctl==3.6.0
+
+# Public PhysioNet dataset download
+awscli==1.46.3
+
+# Optional Notebook execution for development/CV experiments
+nbconvert==7.16.3
+ipykernel==6.29.3
